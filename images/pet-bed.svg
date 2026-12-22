@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" role="img" aria-label="云朵宠物窝">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef7ee"/>
+      <stop offset="1" stop-color="#f8f3e4"/>
+    </linearGradient>
+    <linearGradient id="bed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fb58f"/>
+      <stop offset="1" stop-color="#4f8e6d"/>
+    </linearGradient>
+    <linearGradient id="cushion" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf6"/>
+      <stop offset="1" stop-color="#f3e9d2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="420" height="260" fill="url(#bg)"/>
+  <circle cx="330" cy="52" r="95" fill="url(#glow)"/>
+  <circle cx="62" cy="214" r="70" fill="#dcefe3" opacity=".55"/>
+  <ellipse cx="210" cy="208" rx="150" ry="26" fill="#244c36" opacity=".13"/>
+
+  <!-- 宠物窝主体 -->
+  <ellipse cx="210" cy="150" rx="158" ry="66" fill="#3f7a5b"/>
+  <ellipse cx="210" cy="145" rx="158" ry="66" fill="url(#bed)"/>
+  <ellipse cx="210" cy="143" rx="132" ry="48" fill="#dcefe3"/>
+  <ellipse cx="210" cy="148" rx="132" ry="48" fill="url(#cushion)"/>
+  <path d="M52 150 C52 192 122 218 210 218 C298 218 368 192 368 150 C368 178 298 202 210 202 C122 202 52 178 52 150 Z" fill="#4f8e6d"/>
+  <path d="M70 162 C86 184 144 202 210 202 C276 202 334 184 350 162" fill="none" stroke="#7fb58f" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+
+  <!-- 窝垫上的爪印 -->
+  <g fill="#a9d0b8" opacity=".9" transform="translate(102 136) scale(.85)">
+    <ellipse cx="0" cy="5" rx="10" ry="8"/>
+    <circle cx="-12" cy="-5" r="4.6"/>
+    <circle cx="-4" cy="-10" r="4.6"/>
+    <circle cx="6" cy="-10" r="4.6"/>
+    <circle cx="14" cy="-5" r="4.6"/>
+  </g>
+
+  <!-- 熟睡的小猫 -->
+  <g>
+    <path d="M270 156 C304 154 314 170 296 180 C284 186 272 178 276 168" fill="none" stroke="#e2a26b" stroke-width="13" stroke-linecap="round"/>
+    <ellipse cx="212" cy="152" rx="66" ry="34" fill="#efb47c"/>
+    <ellipse cx="206" cy="160" rx="52" ry="22" fill="#f7d3a8"/>
+    <circle cx="164" cy="140" r="30" fill="#efb47c"/>
+    <path d="M141 123 L137 96 L160 109 Z" fill="#efb47c"/>
+    <path d="M143 119 L141 103 L154 111 Z" fill="#f7d3a8"/>
+    <path d="M187 123 L191 96 L168 109 Z" fill="#efb47c"/>
+    <path d="M185 119 L187 103 L174 111 Z" fill="#f7d3a8"/>
+    <path d="M156 130 L162 136 M172 130 L166 136" stroke="#c9824e" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    <path d="M151 142 Q157 148 163 142" fill="none" stroke="#6b4526" stroke-width="3" stroke-linecap="round"/>
+    <path d="M168 142 Q174 148 180 142" fill="none" stroke="#6b4526" stroke-width="3" stroke-linecap="round"/>
+    <path d="M163 149 l6 4 l-6 4 z" fill="#d9795f" transform="translate(0 -1)"/>
+    <path d="M166 156 q-4 4 -8 1 M166 156 q4 4 8 1" fill="none" stroke="#6b4526" stroke-width="2" stroke-linecap="round"/>
+    <path d="M142 150 L124 146 M142 156 L124 160 M188 150 L206 146 M188 156 L206 160" stroke="#fff8ec" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+  </g>
+
+  <!-- 装饰：爱心、光点、小鱼玩具 -->
+  <path d="M74 112 c-7 -11 -24 -4 -17 9 c4 7 17 16 17 16 c0 0 13 -9 17 -16 c7 -13 -10 -20 -17 -9 z" fill="#e17c55" opacity=".85"/>
+  <g fill="#9bc4a5" opacity=".9">
+    <circle cx="338" cy="126" r="5"/>
+    <circle cx="356" cy="144" r="3"/>
+    <circle cx="78" cy="82" r="4"/>
+  </g>
+  <g stroke="#e17c55" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M322 88 l8 -10 M334 98 l11 -5 M312 96 l-7 -8"/>
+  </g>
+  <g transform="translate(318 182) rotate(-12)">
+    <ellipse cx="0" cy="0" rx="18" ry="10" fill="#8ec6e0"/>
+    <path d="M16 0 L28 -9 L28 9 Z" fill="#6aaed0"/>
+    <circle cx="-8" cy="-2" r="2" fill="#2c4b5d"/>
+  </g>
+</svg>
